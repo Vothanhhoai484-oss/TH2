@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Lập trình React Native",
+    "teacher": "Nguyễn Văn An",
+    "duration": "8 tuần",
+    "price": 1500000
+  },
+  {
+    "id": 2,
+    "name": "Lập trình Node.js",
+    "teacher": "Trần Văn Bình",
+    "duration": "6 tuần",
+    "price": 1200000
+  },
+  {
+    "id": 3,
+    "name": "Thiết kế giao diện Web",
+    "teacher": "Lê Thị Hoa",
+    "duration": "5 tuần",
+    "price": 1000000
+  },
+  {
+    "id": 4,
+    "name": "Cơ sở dữ liệu MongoDB",
+    "teacher": "Phạm Minh Tuấn",
+    "duration": "4 tuần",
+    "price": 9000000
+  }
+]
